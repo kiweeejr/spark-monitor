@@ -1,0 +1,9 @@
+# Runtime data
+*.db
+*.db-journal
+*.sqlite
+*.log
+*.pid
+logs/
+__pycache__/
+*.pyc
